@@ -47,6 +47,9 @@ My research interest includes **Reasoning**, **NL2SQL**, and **HealthCare** of *
 
 # 📝 Publications 
 
+*\*: Equal contribution*
+*‡: Project Lead *
+
 ### 2027
 
 - ``AAAI 2027`` ConfDistil: Calibrating Confidence of Large Language Models via On-Policy Distillation, **Weibin Liao**, Yuhang Wang, Tianlong Wang, Jinyang Zhang, Xin Gao, Xinyu Ma, Yang Lin, Yuheng Huang, Yasha Wang, Wang Xiting, Yinghao Zhu, Liantao Ma.
