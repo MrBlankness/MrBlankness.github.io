@@ -209,11 +209,12 @@ KDD 2025
 - ``MICCAI-CADA 2020`` [3D Attention U-net with Pretraining: A Solution to CADA-Aneurysm Segmentation Challenge](https://link.springer.com/chapter/10.1007/978-3-030-72862-5_6), Ziyu Su, Yizhuan Jia, **Weibin Liao**, Yi Lv, Jiaqi Dou, Zhongwei Sun, Xuesong Li.
 
 # 🍳 Program Committee & Reviewer Service
-- **Program Committee Member** of ICLR25/26/27, NeurIPS25/26, ARR25/26, AAAI26/27, ICML26, KDD26/27
+- **Program Committee Member** of ICLR25/26/27, NeurIPS25/26, ARR25/26, AAAI26/27, ICML26/27, KDD26/27, WWW27
 - **Reviewer** of IEEE TKDE, IEEE TDSC, ACM TOIS, INFFUS
 
 # 🏆 Honors and Awards
 - ```2026``` Nomination of Top Ten Scholars @ Peking University
+- ```2026``` Excellent Scientific Research Award @ Peking University
 - ```2026``` Principal's Scholarship @ Peking University
 - ```2025``` National Scholarship @ Peking University
 - ```2025``` Merit Student Award @ Peking University
